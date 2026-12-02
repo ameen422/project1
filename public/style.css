@@ -1,0 +1,27 @@
+*{
+    margin:0;
+    padding:0;
+}
+table
+ {
+     border-collapse:collapse;
+     margin: 50px;
+     font-size: 20px;
+     border-radius:8px;
+    
+
+ }
+ body{
+    display:flex;
+    align-items:center;
+    justify-content:center; background-color: a;
+     background-color: rgb(20, 121, 204);
+ }
+ h1{
+    margin:25px;
+    font-style:italic;
+    font-family:Arial;
+    color: black;
+    align-items: center;
+ }
+                                                                                                      

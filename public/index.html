@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=,, initial-scale=1.0">
+    <title>login </title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <h1 align="center">form</h1>
+    <form onsubmit="Register(event)">
+        
+          <input type="text" id="name" placeholder="name" required><br><br>
+          <input type="email" id="email" placeholder="Email" required><br><br>
+          <input type="password" id="password" placeholder="Password" required><br>
+          <button type="submit">submit</button><br><br>     
+    </form>  
+<script>
+   async function Register(e) {
+    e.preventDefault();
+        var name = document.getElementById("name").value;
+        var email = document.getElementById("email").value;
+        var password = document.getElementById("password").value;   
+        let response= await fetch('/register',{
+            method:'post',
+             headers:{
+                'Content-Type':'application/json'
+            },
+
+            body:JSON.stringify({name,email,password})
+           
+        })  
+          let data= await response.json(); 
+          alert(data.message);  
+
+    } 
+
+</script>
+</body>
+</html>
